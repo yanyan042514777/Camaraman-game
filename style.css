@@ -1,0 +1,14 @@
+html,body { height:100%; margin:0; background:#111; color:#eee; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial; }
+#gameWrap { display:flex; gap:12px; padding:10px; align-items:flex-start; }
+canvas { background: linear-gradient(#07111a,#0b1b28); border-radius:8px; box-shadow: 0 6px 18px rgba(0,0,0,0.6); }
+#ui { width:320px; }
+.panel { background: rgba(255,255,255,0.03); padding:12px; border-radius:8px; margin-bottom:12px; }
+.title { font-weight:700; margin-bottom:6px; }
+.stat { margin:6px 0; }
+button { background:#1b6cff; border:none; color:white; padding:8px 10px; border-radius:6px; cursor:pointer; font-weight:700; }
+button:disabled { opacity:0.35; cursor:not-allowed; }
+.row { display:flex; gap:8px; align-items:center; }
+.small { font-size:13px; color:#c9d6ff; }
+#shop button { width:100%; text-align:left; padding:10px; }
+#footerTip { color:#9fb2ff; font-size:12px; margin-top:8px; }
+#bigTitle { font-size:18px; font-weight:800; letter-spacing:0.6px; color:#ffd27a; }

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Cameraman vs Skibidi Toilets</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="gameWrap">
+    <canvas id="game" width="900" height="600"></canvas>
+    <div id="ui">
+      <div class="panel">
+        <div id="bigTitle">Cameraman vs Skibidi Toilets</div>
+        <div class="small">Controls: WASD / Arrow keys to move • Aim: mouse • Shoot: Left click</div>
+      </div>
+      <div class="panel">
+        <div class="title">Stats</div>
+        <div class="stat">Health: <span id="healthText">100</span></div>
+        <div class="stat">Coins: <span id="coinsText">0</span></div>
+        <div class="stat">Score: <span id="scoreText">0</span></div>
+        <div class="stat">Wave: <span id="waveText">1</span></div>
+        <div class="stat">Enemies: <span id="enemyCountText">0</span></div>
+      </div>
+      <div id="shop" class="panel">
+        <div class="title">Shop / Upgrades</div>
+        <div class="row" style="margin-bottom:8px;"><button id="buyDamage">Damage +1 (<span id="costDamage">50</span>c)</button></div>
+        <div class="row" style="margin-bottom:8px;"><button id="buyFireRate">Fire Rate + (shoot faster) (<span id="costFire">80</span>c)</button></div>
+        <div class="row" style="margin-bottom:8px;"><button id="buyMaxHP">Max HP +20 (<span id="costHP">100</span>c)</button></div>
+        <div style="margin-top:8px;"><button id="becomeTitan" disabled>Become Titan (cost: <span id="costTitan">500</span>c)</button>
+          <div id="titanInfo" class="small" style="margin-top:6px;">Titan duration: <span id="titanDuration">20</span>s</div>
+          <div id="titanCooldown" class="small" style="margin-top:6px; display:none;">Titan cooldown: <span id="titanCDText">0</span>s</div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="title">Tips</div>
+        <div class="small">- Kill toilets to earn coins and score.<br>- Use shop upgrades between waves.<br>- Titan form is temporary but extremely powerful.<br>- Survive waves to increase spawn intensity.</div>
+        <div id="footerTip">Have fun — press R to restart after death.</div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
